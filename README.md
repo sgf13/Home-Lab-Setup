@@ -108,3 +108,11 @@ Successfully confirmed connectivity to:
 
 Figure 2: Ping attempts from the Kali Linux VM.
 </div>
+
+## Next Steps
+
+- Configure Active Directory Domain Services (AD DS)
+- Join Windows 10 client to the domain
+- Create users and apply Group Policies
+- Begin offensive security testing using Kali Linux
+- Analyze authentication and system logs
