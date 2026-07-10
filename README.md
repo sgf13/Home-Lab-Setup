@@ -1,5 +1,8 @@
 # Home Lab Setup
 
+## Overview
+This project demonstrates the setup of a segmented virtual lab designed to simulate a small enterprise enviroment. It will serve as the foundation for future cybersecurity labs. The lab was built using VirtualBox and it includes multiple virtual machines configured for isolation, controlled connectivity, and future security testing.
+
 ## Objective
 To design and implement a segmented virtualized network lab that simulates a small enterprise environment using Active Directory. This phase focuses on building and configuring the core infrastructure, including virtual machines, network segmentation, and controlled internet access for designated hosts (Windows Server 2025 domain controller and Kali Linux system), while isolating client and vulnerable systems within a private network.
 
